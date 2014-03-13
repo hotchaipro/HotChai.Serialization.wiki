@@ -53,7 +53,7 @@ IObjectReader supports the following primitive value types:
 
 > Note that a quota must be specified for Byte[] and String types, in order to limit the damage that can be caused by malformed or malicious serializer input (e.g., over a network).
 
-## Reading array
+## Reading an array
 
 Arrays can contain primitive value types as well as nested objects or arrays.
 
