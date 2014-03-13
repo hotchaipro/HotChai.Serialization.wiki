@@ -1,4 +1,4 @@
-Given the following class
+Given the following class:
 
 ```csharp
 class Person
@@ -51,15 +51,8 @@ Person DeserializePerson(Stream stream)
 }
 ```
 
-Note that new members can be added without breaking compatibility with older code that doesn't explicitly handle them.
+> Note that new members can be added without breaking compatibility with older code that doesn't explicitly handle them. No extra coding required!
 
-Serialize.NET currently supports the following serialization formats (in order of efficiency):
+> To serialize the object a different format, choose a different implementation of IObjectReader/Writer. No need to modify your serialization code!
 
-* [PBON](http://pbon.info) (PortableBinaryObjectReader / PortableBinaryObjectWriter)
-* [Bencode](http://en.wikipedia.org/wiki/Bencode) (BencodingObjectReader / BencodingObjectWriter)
-* [JSON](http://json.org) (JsonObjectReader / JsonObjectWriter)
-* [XML](http://en.wikipedia.org/wiki/XML) (XmlObjectReader / XmlObjectWriter)
-
-The same serialization code works with all of these formats. Just choose the implementation of IObjectReader/IObjectWriter you prefer.
-
-This allows you to, for example, use a human-readable format like JSON during testing and switch to a more efficient binary format like PBON in production.
+> This allows you to, for example, use a human-readable format like JSON during testing and easily switch to a more efficient binary format like PBON in production.
