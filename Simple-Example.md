@@ -39,15 +39,18 @@ Person DeserializePerson(Stream stream)
         {
             if (memberKey == 1)
             {
-                person.Name= reader.ReadValueAsString(250);
+                person.Name = reader.ReadValueAsString(250);
             }
             else if (memberKey == 2)
             {
                 person.Age = reader.ReadValueAsInt32();
             }
         }
+
         reader.ReadEndObject();
     }
+
+    return person;
 }
 ```
 
