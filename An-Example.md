@@ -1,5 +1,3 @@
-## An Example
-
 Given the following class
 
 ```csharp
@@ -10,7 +8,7 @@ class Person
 }
 ```
 
-Here's how we could serialize it to a stream:
+Here's how we could serialize it to a JSON stream:
 
 ```csharp
 void SerializePerson(Person person, Stream stream)
@@ -57,10 +55,10 @@ Note that new members can be added without breaking compatibility with older cod
 
 Serialize.NET currently supports the following serialization formats (in order of efficiency):
 
-* [PBON](http://pbon.info) (PortableBinaryObjectReader/PortableBinaryObjectWriter)
-* [Bencode](http://en.wikipedia.org/wiki/Bencode) (BencodingObjectReader/BencodingObjectWriter)
-* [JSON](http://json.org) (JsonObjectReader/JsonObjectWriter)
-* [XML](http://en.wikipedia.org/wiki/XML) (XmlObjectReader/XmlObjectWriter)
+* [PBON](http://pbon.info) (PortableBinaryObjectReader / PortableBinaryObjectWriter)
+* [Bencode](http://en.wikipedia.org/wiki/Bencode) (BencodingObjectReader / BencodingObjectWriter)
+* [JSON](http://json.org) (JsonObjectReader / JsonObjectWriter)
+* [XML](http://en.wikipedia.org/wiki/XML) (XmlObjectReader / XmlObjectWriter)
 
 The same serialization code works with all of these formats. Just choose the implementation of IObjectReader/IObjectWriter you prefer.
 
