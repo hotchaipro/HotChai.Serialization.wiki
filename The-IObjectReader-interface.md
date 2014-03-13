@@ -1,9 +1,5 @@
 The IObjectReader interface supports reading (or deserializing) objects written with IObjectWriter.
 
-## Object Structure
-
-An object has an explicit start and end, with an 
-
 To read an object, first call the ReadStartObject() method.
 
 `if (reader.ReadStartObject()`
