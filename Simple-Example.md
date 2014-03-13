@@ -53,6 +53,6 @@ Person DeserializePerson(Stream stream)
 
 > Note that new members can be added without breaking compatibility with older code that doesn't explicitly handle them. No extra coding required!
 
-To serialize the object a different format, choose a different implementation of IObjectReader/Writer. No need to modify your serialization code!
+To serialize the object a different format, choose a different implementation of IObjectReader/Writer. No need to modify your serialization code! (See [[Supported Formats]] for details.)
 
 This allows you to, for example, use a human-readable format like JSON during testing and easily switch to a more efficient binary format like PBON in production.
