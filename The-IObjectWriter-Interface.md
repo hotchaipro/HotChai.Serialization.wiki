@@ -2,15 +2,15 @@ The IObjectWriter interface supports writing(or serializing) objects in a format
 
 ## Writing an object
 
-To write a null object, call the WriteNullValue() method:
+To write a null object, call **WriteNullValue**:
 
 `if (obj == null) { writer.WriteNullValue(); }`
 
-Otherwise, call the WriteStartObject() method:
+Otherwise, call **WriteStartObject**:
 
 `writer.WriteStartObject();`
 
-Write each member key and value:
+Write each member key and value using **WriteStartMember**, **WriteValue**, and **WriteEndMember**:
 
 ```csharp
 writer.WriteStartMember(1);
@@ -18,9 +18,9 @@ writer.WriteValue("Hello, World!");
 writer.WriteEndMember();
 ```
 
-> Note that member keys are of type int in order to optimize the size of the serialized structures. However, it is possible to create a simple mapping of Strings to and from Int32 values using the .NET Dictionary class should you wish.
+> Note that member keys are integers in order to optimize the size of the serialized data structures. However, it is possible to create a simple mapping of Strings to and from integer values using the .NET Dictionary class should you wish.
 
-And finally, write the end of the object:
+And finally, call **WriteEndObject**:
 
 `writer.WriteEndObject();`
 
@@ -61,15 +61,15 @@ Arrays can contain primitive value types as well as nested objects or arrays.
 
 > Note that an array cannot be a top-level object. This ensures that all serialized objects can be extended with new members without breaking backward compatibility.
 
-To write a null array, call the **WriteNullValue** method:
+To write a null array, call **WriteNullValue**:
 
 `if (array == null) { writer.WriteNullValue(); }`
 
-Otherwise, call the **WriteStartArray** method:
+Otherwise, call **WriteStartArray**:
 
 `writer.WriteStartArray();`
 
-Write each array value:
+Write each array value using **WriteValue**:
 
 ```csharp
 foreach (var value in array)
@@ -78,7 +78,7 @@ foreach (var value in array)
 }
 ```
 
-And finally, call WriteEndArray:
+And finally, call **WriteEndArray**:
 
 `writer.WriteEndArray();`
 
