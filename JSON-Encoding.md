@@ -11,3 +11,7 @@ The JSON format output by **JsonObjectWriter** is valid JSON (as can be verified
 * JsonObjectReader does not allow whitespace in the JSON encoding.
 
 > Note that the JSON output by **JsonObjectWriter** meets these requirements.
+
+## More information
+
+For more information about JSON encoding, see http://json.org.
