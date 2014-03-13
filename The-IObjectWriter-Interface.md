@@ -1,4 +1,6 @@
-The IObjectWriter interface supports writing(or serializing) objects in a format that can be later read by IObjectReader.
+The IObjectWriter interface supports writing (or serializing) objects in a format that can be later read by IObjectReader.
+
+IObjectWriter supports a range of primitive value types as well as arrays (including multidimensional arrays) and nested objects.
 
 ## Writing an object
 
