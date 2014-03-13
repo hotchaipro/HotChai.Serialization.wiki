@@ -1,6 +1,6 @@
 Serialize.NET currently supports the following serialization formats:
 
-* [PBON](http://pbon.info) (PortableBinaryObjectReader / PortableBinaryObjectWriter)
-* [Bencode](http://en.wikipedia.org/wiki/Bencode) (BencodingObjectReader / BencodingObjectWriter)
-* [JSON](http://json.org) (JsonObjectReader / JsonObjectWriter)
-* [XML](http://en.wikipedia.org/wiki/XML) (XmlObjectReader / XmlObjectWriter)
+* [PBON](http://pbon.info) See [[PBON Encoding]] for details.
+* [Bencode](http://en.wikipedia.org/wiki/Bencode) See [[Bencoding]] for details.
+* [JSON](http://json.org)  See [[JSON Encoding]] for details.
+* [XML](http://en.wikipedia.org/wiki/XML)  See [[XML Encoding]] for details.
