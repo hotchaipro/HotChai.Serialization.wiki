@@ -1,26 +1,28 @@
-The IObjectReader interface supports reading (or deserializing) objects written with IObjectWriter.
+The IObjectReader interface supports reading (or deserializing) objects written by IObjectWriter.
+
+IObjectReader supports a range of primitive value types as well as arrays (including multidimensional arrays) and nested objects.
 
 ## Reading an object
 
-To read an object, first call the ReadStartObject() method.
+To read an object, first call **ReadStartObject**:
 
 `    if (reader.ReadStartObject())`
 
 If it returns false, the object is null.
 
-Otherwise, enumerate the object members using the ReadNextMemberKey() method.
+Otherwise, enumerate the object members using **ReadNextMemberKey**:
 
 `    while (reader.ReadNextMemberKey())`
 
-If it returns true, use the MemberKey property to determine which value to read, and read it using one of the ReadValue* methods.
+If it returns true, use the **MemberKey** property to determine which member was read, and read the member value using one of the **ReadValue** methods:
 
 `    if (reader.MemberKey == 1) { reader.ReadValueAsInt32(); }`
 
-Otherwise, read the end of the object.
+Otherwise, call **ReadEndObject**:
 
 `    reader.ReadEndObject();`
 
-> Note that ReadNextMemberKey() will automatically skip member values that are not explicitly read.
+> Note that **ReadNextMemberKey** will automatically skip member values that are not explicitly read.
 
 > This means that new members can be added (even with deeply nested values) without breaking backward compatibility with older code.
 
@@ -51,25 +53,25 @@ IObjectReader supports the following primitive value types:
 
 > Note that a quota must be specified for Byte[] and String types, in order to limit the damage that can be caused by malformed or malicious serializer input (e.g., over a network).
 
-## Reading arrays
+## Reading array
 
 Arrays can contain primitive value types as well as nested objects or arrays.
 
-To read an array, first call ReadStartArray:
+To read an array, first call **ReadStartArray**:
 
 `    if (reader.ReadStartArray())`
 
 If it returns false, the array is null.
 
-Otherwise, enumerate the members of the array using MoveToNextArrayValue.
+Otherwise, enumerate the members of the array using **MoveToNextArrayValue**:
 
 `    while (reader.MoveToNextArrayValue())`
 
-If it returns true, read the array value using one of the ReadValue* methods.
+If it returns true, read the array value using one of the **ReadValue** methods:
 
 `    reader.ReadValueAsInt32();`
 
-Otherwise, read the end of the array.
+Otherwise, call **ReadEndArray**:
 
 `    reader.ReadEndArray();`
 
