@@ -2,7 +2,7 @@ Serialize.NET supports reading and writing JSON content using the **JsonObjectRe
 
 ## Limitations
 
-The JSON format output by **JsonObjectWriter** is valid JSON (as can be verified using JSON-Lint), however, **JsonObjectReader** cannot read any arbitrary JSON document.
+The JSON format output by **JsonObjectWriter** is valid JSON (as can be verified using [JSONLint](http://jsonlint.com)), however, **JsonObjectReader** cannot read any arbitrary JSON document.
 
 * JsonObjectReader does not support top-level arrays. This is to ensure that all serialized objects support backward compatibility through adding new members.
 
