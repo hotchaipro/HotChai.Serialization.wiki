@@ -1,14 +1,14 @@
 Serialize.NET is a small and efficient library for serializing basic .NET types.
 
-# An Example
+## An Example
 
 Here's how we could serialize the following class to a stream:
 
 `class Person`
 `{`
-    `public string Name { get; set; }`
-    `public int Age { get; set; }`
-`}`
+    public string Name { get; set; }
+    public int Age { get; set; }
+}`
 
 `void SerializePerson(Person person, Stream stream)`
 `{`
