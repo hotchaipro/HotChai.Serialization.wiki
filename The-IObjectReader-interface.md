@@ -1,6 +1,6 @@
 The IObjectReader interface supports reading (or deserializing) objects written with IObjectWriter.
 
-## Reading the basic object structure
+## Reading an object
 
 To read an object, first call the ReadStartObject() method.
 
@@ -37,7 +37,7 @@ if (reader.ReadStartObject())
 }
 ```
 
-## Reading primitive value types
+## Reading primitive values
 
 IObjectReader supports the following primitive value types:
 
@@ -46,7 +46,7 @@ IObjectReader supports the following primitive value types:
 * Int64 / UInt64 (ReadValueAsInt64/UInt64())
 * Single (ReadValueAsSingle())
 * Double (ReadValueAsDouble())
-* Byte[] (ReadValueAsBytes(int quota))
+* Byte\[\] (ReadValueAsBytes(int quota))
 * String (ReadValueAsString(int quota))
 
 > Note that a quota must be specified for Byte[] and String types, in order to limit the damage that can be caused by malformed or malicious serializer input (e.g., over a network).
