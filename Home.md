@@ -16,6 +16,7 @@ Serialize.NET provides a simple .NET interface to serialize and deserialize obje
 * [[Syntax Extensions]] - Extensions for less verbose serialization code.
 * [[Simple Example]] - A complete example of serializing and deserializing a simple object.
 * [[Complex Example]] - A more complex example.
+* [[Supported Formats]] - Supported serialization formats.
 * [[JSON Encoding]] - JSON encoding details
 * [[XML Encoding]] - XML encoding details
 * [[Bencoding]] - Bencode details
