@@ -8,7 +8,7 @@ class Person
 }
 ```
 
-Here's how we could serialize it to a JSON stream:
+Here's how we can serialize it to a JSON stream:
 
 ```csharp
 void SerializePerson(Person person, Stream stream)
