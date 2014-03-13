@@ -11,6 +11,14 @@ Serialize.NET provides a simple .NET interface to serialize and deserialize obje
 
 ## Documentation
 
-* [[The IObjectWriter Interface]] - This interface supports writing serialized objects.
-* [[The IObjectReader Interface]] - This interface supports reading serialized objects.
-* [[An Example]] - A complete example of serializing and deserializing a simple object.
+* [[The IObjectWriter Interface]] - This interface writes serialized objects.
+* [[The IObjectReader Interface]] - This interface reads serialized objects.
+* [[Syntax Extensions]] - Some extensions for less verbose serialization code.
+* [[Simple Example]] - A complete example of serializing and deserializing a simple object.
+* [[Complex Example]] - A more complex example.
+* [[JSON Encoding]] - JSON encoding details
+* [[XML Encoding]] - XML encoding details
+* [[Bencoding]] - Bencode details
+* [[PBON Encoding]] - PBON encoding details
+* [[Extending IObjectReader]] - Creating a new reader encoding
+* [[Extending IObjectWriter]] - Creating a new writer encoding
