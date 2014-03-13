@@ -18,7 +18,7 @@ writer.WriteValue("Hello, World!");
 writer.WriteEndMember();
 ```
 
-> Note that StartMember requires an integer key value in order to optimize the size of the serialized data structures. However, it is possible to create a simple mapping of Strings to and from integer values using the .NET Dictionary class should you wish.
+> Note that **WriteStartMember** requires an integer key value in order to optimize the size of the serialized data structures. However, it is possible to create a simple mapping of Strings to and from integer values using the .NET Dictionary class should you wish.
 
 And finally, call **WriteEndObject**:
 
