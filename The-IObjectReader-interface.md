@@ -22,7 +22,7 @@ Otherwise, read the end of the object.
 
 > Note that ReadNextMemberKey() will automatically skip member values that are not explicitly read.
 
-This means that new members can be added (even with deeply nested values) without breaking backward compatibility with older code.
+> This means that new members can be added (even with deeply nested values) without breaking backward compatibility with older code.
 
 Here's the complete example:
 
