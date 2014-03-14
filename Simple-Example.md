@@ -3,23 +3,27 @@ Given the following class:
 ```csharp
 class Person
 {
+    public int Id { get; set; }
     public string Name { get; set; }
-    public int Age { get; set; }
 }
 ```
 
-Here's how we can serialize it to a JSON stream:
+Here's how we can serialize it to a stream:
 
 ```csharp
 void SerializePerson(Person person, Stream stream)
 {
     IObjectWriter writer = new JsonObjectWriter(stream);
+
     if (writer.WriteStartObject(person))
     {
-        writer.WriteMember(1, person.Name);
-        writer.WriteMember(2, person.Age);
+        writer.WriteMember(1, person.Id);
+        writer.WriteMember(2, person.Name);
+
         writer.WriteEndObject();
     }
+
+    writer.Flush();
 }
 ```
 
@@ -31,19 +35,20 @@ Person DeserializePerson(Stream stream)
     IObjectReader reader = new JsonObjectReader(stream);
 
     Person person = null;
+
     if (reader.ReadStartObject())
     {
         person = new Person();
 
         while (reader.ReadNextMemberKey())
         {
-            if (memberKey == 1)
+            if (reader.MemberKey == 1)
+            {
+                person.Id = reader.ReadValueAsInt32();
+            }
+            else if (reader.MemberKey == 2)
             {
                 person.Name = reader.ReadValueAsString(250);
-            }
-            else if (memberKey == 2)
-            {
-                person.Age = reader.ReadValueAsInt32();
             }
         }
 
