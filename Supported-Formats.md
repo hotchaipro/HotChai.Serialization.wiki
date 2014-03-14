@@ -23,19 +23,19 @@ Person person = new Person()
 };
 ```
 
-### PBON (10 bytes)
+**PBON** (10 bytes)
 
 `7B-01-01-01-02-03-46-6F-6F-7D` `{.....Foo}`
 
-### BEncode (16 bytes)
+**BEncode** (16 bytes)
 
 `64-31-3A-31-69-31-65-31-3A-32-33-3A-46-6F-6F-65` `d1:1i1e1:23:Fooe`
 
-### JSON (17 bytes)
+**JSON** (17 bytes)
 
 `7B-22-31-22-3A-31-2C-22-32-22-3A-22-46-6F-6F-22-7D` `{"1":1,"2":"Foo"}`
              
-### XML (101 bytes)
+**XML** (101 bytes)
 
 ```
 3C-6F-62-6A-65-63-74-3E <object>
