@@ -38,20 +38,22 @@ Person person = new Person()
 ## XML (101 bytes)
 
 ```
-3C-6F-62-6A-65-63-74-3E <object>
-3C-6D-65-6D-62-65-72-20 <member 
-6B-65-79-3D-22-31-22-3E key="1">
-3C-76-61-6C-75-65-3E-31 <value>1
-3C-2F-76-61-6C-75-65-3E </value>
-3C-2F-6D-65-6D-62-65-72 </member
-3E-3C-6D-65-6D-62-65-72 ><member
-20-6B-65-79-3D-22-32-22  key="2"
-3E-3C-76-61-6C-75-65-3E ><value>
-46-6F-6F-3C-2F-76-61-6C Foo</val
-75-65-3E-3C-2F-6D-65-6D ue></mem
-62-65-72-3E-3C-2F-6F-62 ber></ob
-6A-65-63-74-3E          ject>
+3C-6F-62-6A-65-63-74-3E
+3C-6D-65-6D-62-65-72-20
+6B-65-79-3D-22-31-22-3E
+3C-76-61-6C-75-65-3E-31
+3C-2F-76-61-6C-75-65-3E
+3C-2F-6D-65-6D-62-65-72
+3E-3C-6D-65-6D-62-65-72
+20-6B-65-79-3D-22-32-22
+3E-3C-76-61-6C-75-65-3E
+46-6F-6F-3C-2F-76-61-6C
+75-65-3E-3C-2F-6D-65-6D
+62-65-72-3E-3C-2F-6F-62
+6A-65-63-74-3E
 ```
+<object> <member key="1"><value>1</value></member><member key="2"><value>Foo</value></member></object>
+
 ## SimpleObject encoding
 
 * PBON - 411 bytes
