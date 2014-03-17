@@ -22,9 +22,13 @@ writer.WriteEndMember();
 
 > Note that **WriteStartMember** requires an integer key value in order to optimize the size of the serialized data structures. However, it is possible to create a simple mapping of strings to and from these integer values using the .NET Dictionary class should you wish.
 
-And finally, call **WriteEndObject**:
+Call **WriteEndObject**:
 
 `writer.WriteEndObject();`
+
+And finally, call **Flush** to clear out any buffers and write them to the output:
+
+`writer.Flush();`
 
 Here's the complete example:
 
@@ -43,6 +47,8 @@ else
 
     writer.WriteEndObject();
 }
+
+writer.Flush();
 ```
 
 ## Writing primitive values
