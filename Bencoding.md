@@ -10,7 +10,7 @@ Serialize.NET supports reading and writing Bencoded content using the **Bencodin
 
 * Floating point values are not explicitly supported by the [Bencoding specification](https://wiki.theory.org/BitTorrentSpecification#Bencoding). In the spirit of readability that is part of the Bencoding design, floating point values are Bencoded as human-readable strings rather than a typically more compact binary representation, e.g., 1.1 is encoded as `3:1.1`.
 
-* Objects are Bencoded as dictionaries, with member keys being encoded as strings (as required by the specification).
+* Objects are Bencoded as dictionaries, with member keys encoded as strings (as required by the specification).
 
 For example, the following is an encoded object with two members (the string "Bob" and the integer value 1):
 
