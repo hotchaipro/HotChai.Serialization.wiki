@@ -15,8 +15,14 @@ void SerializePerson(Person person, Stream stream)
 {
     IObjectWriter writer = new JsonObjectWriter(stream);
 
-    if (writer.WriteStartObject(person))
+    if (person == null)
     {
+        writer.WriteNullValue();
+    }
+    else
+    {
+        writer.WriteStartObject()
+
         writer.WriteMember(1, person.Id);
         writer.WriteMember(2, person.Name);
 
