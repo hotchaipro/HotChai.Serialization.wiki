@@ -12,13 +12,13 @@ Serialize.NET supports reading and writing Bencoded content using the **Bencodin
 
 * Objects are Bencoded as dictionaries, with member keys encoded as strings (as required by the specification).
 
-For example, the following is an encoded object with two members (the string "Bob" and the integer value 1):
+    For example, the following is an encoded object with two members (the string "Bob" and the integer value 1):
 
-`d 1:1 3:Bob 1:2 i1e e` (whitespace added for readability)
+    `d 1:1 3:Bob 1:2 i1e e` (whitespace added for readability)
 
 * Arrays are Bencoded as lists, e.g., [1, 2, 3] is encoded as `l i1e i2e i3e e` (whitespace added for readability).
 
-* * The [Bencoding specification](https://wiki.theory.org/BitTorrentSpecification#Bencoding) does not explicitly support null values, so the Serialize.NET implementation adds the token "n" to represent a null value.
+* The [Bencoding specification](https://wiki.theory.org/BitTorrentSpecification#Bencoding) does not explicitly support null values, so the Serialize.NET implementation adds the token "n" to represent a null value.
 
 ## Limitations
 
