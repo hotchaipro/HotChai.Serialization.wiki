@@ -28,8 +28,6 @@ void SerializePerson(Person person, Stream stream)
 
         writer.WriteEndObject();
     }
-
-    writer.Flush();
 }
 ```
 
