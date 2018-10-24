@@ -1,9 +1,11 @@
 Serialize.NET currently supports the following serialization formats:
 
-* [PBON](http://pbon.info) - See [[PBON Encoding]] for details.
-* [Bencode](http://en.wikipedia.org/wiki/Bencode) - See [[Bencoding]] for details.
-* [JSON](http://json.org) - See [[JSON Encoding]] for details.
-* [XML](http://en.wikipedia.org/wiki/XML) - See [[XML Encoding]] for details.
+* [[PBON|PBON Encoding]] - best size and performance, not readable
+* [[Bencoding]] - good size (except binary), good performance, somewhat readable
+* [[JSON|JSON Encoding]] - good size (except binary), good performance, very readable
+* [[XML|XML Encoding]] - bloated size, good performance, readable
+
+Typical usage might be to first use a readable encoding such as JSON during development and then switch to PBON for production.
 
 ## Example encodings
 
