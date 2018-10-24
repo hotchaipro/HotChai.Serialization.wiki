@@ -55,14 +55,18 @@ Person person = new Person()
 6A-65-63-74-3E          ject>
 ```
 
-## SimpleObject encoding
+# Benchmark Comparisons
+
+Following are the serialized sizes of the objects used in the unit test benchmarks for comparison:
+
+## SimpleObject
 
 * PBON - 411 bytes
 * Bencode - 927 bytes
 * JSON - 1,062 bytes
 * XML - 3,526 bytes
 
-## ComplexObject encoding
+## ComplexObject
 
 * PBON - 4,297 bytes
 * Bencode - 9,562 bytes
