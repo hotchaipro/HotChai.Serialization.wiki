@@ -1,6 +1,6 @@
 * [[Object Structure]]
 * [[Writing An Object]]
 * [[Reading An Object]]
-* [[Simple Example]]
+* [[A Complete Example]]
 * [[Supported Formats]]
 * [[Building Your Project]]
