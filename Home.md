@@ -12,7 +12,7 @@ Serialize.NET provides a simple .NET interface to serialize and deserialize obje
 
 ## Documentation
 
-* [[Object Structure]] - The logical structure of a serialized object.
+* [[Object Structure]] - An overview of the structure of a serialized object.
 * [[Writing An Object]] - Serialize an object to a stream.
 * [[Reading An Object]] - Deserialize an object from a stream.
 * [[Simple Example]] - A complete example of serializing and deserializing a simple object.
