@@ -3,3 +3,4 @@
 * [[Reading An Object]]
 * [[Simple Example]]
 * [[Supported Formats]]
+* [[Building Your Project]]
