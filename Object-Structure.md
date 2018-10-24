@@ -1,5 +1,3 @@
-# Object Structure
-
 The logical structure of a serialized object is as follows:
 
 An **`object`** is an unordered set of key/value pairs enclosed in a `start-object` and `end-object` delimiter.
