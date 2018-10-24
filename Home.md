@@ -17,4 +17,4 @@ Serialize.NET provides a simple .NET interface to serialize and deserialize obje
 * [[Reading An Object]] - Deserialize an object from a stream.
 * [[Simple Example]] - A complete example of serializing and deserializing a simple object.
 * [[Supported Formats]] - Supported serialization formats.
-* [[Project Structure]] - Recommendations for using Serialize.NET in your Visual Studio project.
+* [[Building Your Project]] - How to include Serialize.NET in your Visual Studio project.
