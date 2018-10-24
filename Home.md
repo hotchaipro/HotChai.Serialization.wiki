@@ -12,7 +12,7 @@ Serialize.NET provides a simple .NET interface to serialize and deserialize obje
 
 ## Documentation
 
-* [[The IObjectWriter Interface]] - Writes serialized objects.
-* [[The IObjectReader Interface]] - Reads serialized objects.
+* [[Writing An Object]] - Serialize an object to a stream.
+* [[Reading An Object]] - Deserialize an object from a stream.
 * [[Simple Example]] - A complete example of serializing and deserializing a simple object.
 * [[Supported Formats]] - Supported serialization formats.
