@@ -12,7 +12,7 @@ If it returns false, the object is null.
 
 Otherwise, enumerate the object members using **ReadNextMemberKey**:
 
-`    while (reader.ReadNextMemberKey())`
+`    while (reader.MoveToNextMember())`
 
 If it returns true, use the **MemberKey** property to determine which member was read, and read the member value using one of the **ReadValue** methods:
 
@@ -22,18 +22,23 @@ Otherwise, call **ReadEndObject**:
 
 `    reader.ReadEndObject();`
 
-> Note that **ReadNextMemberKey** will automatically skip member values that are not explicitly read.
+> Note that **MoveToNextMember** will automatically skip member values that are not explicitly read.
 
 > This means that new members can be added (even with deeply nested values) without breaking backward compatibility with older code.
 
-Here's the complete example:
+Here's a complete example:
 
 ```csharp
 if (reader.ReadStartObject())
 {
-    while (reader.ReadNextMemberKey())
+    while (reader.MoveToNextMember())
     {
-        if (reader.MemberKey == 1) { reader.ReadValueAsInt32(); }
+        switch (reader.MemberKey)
+        {
+            case 1:
+                int value = reader.ReadValueAsInt32();
+                break;
+        }
     }
     reader.ReadEndObject();
 }
