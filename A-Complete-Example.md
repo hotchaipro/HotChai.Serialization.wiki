@@ -3,8 +3,8 @@ Given the following class:
 ```csharp
 class Person
 {
-    public int Id { get; set; }
-    public string Name { get; set; }
+    public int Id;
+    public string Name;
 }
 ```
 
@@ -13,21 +13,14 @@ Here's how we can serialize it to a stream:
 ```csharp
 void SerializePerson(Person person, Stream stream)
 {
-    IObjectWriter writer = new JsonObjectWriter(stream);
+    var writer = new JsonObjectWriter(stream);
 
-    if (person == null)
-    {
-        writer.WriteNullValue();
-    }
-    else
-    {
-        writer.WriteStartObject()
+    writer.WriteStartObject()
 
-        writer.WriteMember(1, person.Id);
-        writer.WriteMember(2, person.Name);
+    writer.WriteMember(1, person.Id);
+    writer.WriteMember(2, person.Name);
 
-        writer.WriteEndObject();
-    }
+    writer.WriteEndObject();
 }
 ```
 
@@ -36,7 +29,7 @@ And here's how we can read it back:
 ```csharp
 Person DeserializePerson(Stream stream)
 {
-    IObjectReader reader = new JsonObjectReader(stream);
+    var reader = new JsonObjectReader(stream);
 
     Person person = null;
 
@@ -44,15 +37,17 @@ Person DeserializePerson(Stream stream)
     {
         person = new Person();
 
-        while (reader.ReadNextMemberKey())
+        while (reader.MoveToNextMember())
         {
-            if (reader.MemberKey == 1)
+            switch (reader.MemberKey)
             {
-                person.Id = reader.ReadValueAsInt32();
-            }
-            else if (reader.MemberKey == 2)
-            {
-                person.Name = reader.ReadValueAsString(250);
+                case 1:
+                    person.Id = reader.ReadValueAsInt32();
+                    break;
+
+                case 2:
+                    person.Name = reader.ReadValueAsString(250);
+                    break;
             }
         }
 
