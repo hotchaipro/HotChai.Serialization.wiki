@@ -16,4 +16,4 @@ The HotChai.Serialization library provides a simple .NET interface to serialize 
 * [[Reading An Object]] - Deserialize an object from a stream.
 * [[A Complete Example]] - A complete example of serializing and deserializing a .NET object.
 * [[Supported Formats]] - Supported serialization formats.
-* [[Building Your Project]] - How to include Serialize.NET in your Visual Studio project.
+* [[Building Your Project]] - How to use HotChai.Serialization in your Visual Studio project.
