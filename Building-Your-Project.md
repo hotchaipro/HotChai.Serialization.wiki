@@ -1,13 +1,13 @@
-The Serialize.NET library can be used either via Nuget or as a Visual Studio shared project.
+The HotChai.Serialization library can be used either as a NuGet package or as a Visual Studio shared project.
 
-# Nuget Package
+# NuGet Package
 
-The Serialize.NET library is available as a [Nuget package](https://www.nuget.org/packages/HotChai.Serialization/). All of the supported encodings are conveniently included in this package as a single dynamic link library.
+The HotChai.Serialization library is available as a [NuGet package](https://www.nuget.org/packages/HotChai.Serialization/). All of the supported encodings are conveniently included in this package.
 
 # Shared Project
 
-The Serialize.NET library can also be used as a Visual Studio shared project.
+The HotChai.Serialization library can also be used as a Visual Studio shared project.
 
-The advantage of this approach is that you don't add another binary to your project, and you can selectively include only the encodings that you require.
+The advantage of this approach is that you can compile the library with the same .NET version as your primary project and avoid .NET dll version dependency issues, and you can selectively include only the encodings that you require.
 
-Add the **HotChai.Serialization.Core** shared project and each of the appropriate <b>HotChai.Serialization.*</b> project(s) that you require for the encodings used in your project.
+Add the `HotChai.Serialization.Core` shared project and each of the appropriate `HotChai.Serialization.*` project(s) that you require for the encodings used in your project.
